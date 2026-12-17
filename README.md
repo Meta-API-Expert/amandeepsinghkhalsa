@@ -109,7 +109,7 @@ I provide independent Meta App Review and API permission approval services for b
 ## Connect With Me
 
 - **Website:** [singhamandeep.com](https://singhamandeep.com/)
-- **LinkedIn:** [linkedin.com/in/amandeepsinghkhalsa](https://www.linkedin.com/in/amandeepsinghkhalsa/)
+- **LinkedIn:** [linkedin.com/in/meta-api-expert](https://www.linkedin.com/in/meta-api-expert/)
 - **Medium:** [metaapiexpert.medium.com](https://metaapiexpert.medium.com/)
 - **YouTube:** [YouTube Channel](https://www.youtube.com/channel/UC0LvaAAomyOiIrZU3pjEdug)
 - **X (Twitter):** [@amandeep_the](https://x.com/amandeep_the)
