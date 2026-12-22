@@ -1,122 +1,210 @@
-# Amandeep Singh — Meta API Expert & Facebook App Review Specialist
+<div align="center">
 
-I am **Amandeep Singh**, an independent **Meta API Expert**, **Facebook App Review Specialist**, and **API Verification Consultant** based in Punjab, India, serving SaaS founders, agencies, developers, and businesses worldwide.
+# Amandeep Singh
+### Meta API Expert &middot; Facebook App Review Specialist &middot; Multi-Platform API Approval Consultant
 
-I specialize in Meta App Review, Facebook Graph API permissions, Instagram Graph API approval, WhatsApp Cloud API approval, Advanced Access permissions, Meta Business Portfolio Verification, Tech Provider onboarding compliance, and resolving rejected Meta App Review submissions.
+<p>
+  <strong>Helping SaaS founders, agencies, and developers worldwide get Meta, Google, YouTube, LinkedIn, TikTok &amp; X API permissions approved.</strong>
+</p>
 
-- **Official Website:** [singhamandeep.com](https://singhamandeep.com/)
-- **About Me:** [About Amandeep Singh](https://singhamandeep.com/about/)
-- **Public Technical Handbook:** [meta-app-review-handbook](https://github.com/amandeepsinghkhalsa/meta-app-review-handbook)
-- **Direct Contact:** [Chat on WhatsApp](https://wa.me/917009556505) | [Contact Page](https://singhamandeep.com/contact/)
+<p>
+  <img src="https://img.shields.io/badge/Experience-10%2B%20Years-0A66C2?style=for-the-badge" alt="10+ Years Experience" />
+  <img src="https://img.shields.io/badge/Meta%20Apps%20Approved-500%2B-1877F2?style=for-the-badge&logo=meta&logoColor=white" alt="500+ Meta Apps Approved" />
+  <img src="https://img.shields.io/badge/Permissions%20Approved-10%2C000%2B-059669?style=for-the-badge" alt="10,000+ Permissions Approved" />
+</p>
 
-## Professional Experience & Background
+<br />
+
+<p>
+  <a href="https://wa.me/917009556505">
+    <img src="https://img.shields.io/badge/WHATSAPP-%2B91%2070095%2056505-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" width="380" alt="Chat on WhatsApp" />
+  </a>
+</p>
+
+<p>
+  <a href="https://singhamandeep.com/">Website</a> &nbsp;&bull;&nbsp;
+  <a href="https://singhamandeep.com/case-studies/">Case Studies</a> &nbsp;&bull;&nbsp;
+  <a href="https://singhamandeep.com/reviews/">Client Reviews</a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/amandeepsinghkhalsa/meta-app-review-handbook">Technical Handbook</a> &nbsp;&bull;&nbsp;
+  <a href="https://singhamandeep.com/contact/">Contact Page</a>
+</p>
+
+</div>
+
+---
+
+## About Me
+
+I am **Amandeep Singh**, an independent **Meta API Expert**, **Facebook App Review Specialist**, and **API Verification Consultant** based in Punjab, India, working with SaaS founders, agencies, developers, and businesses worldwide.
 
 - **10+ years of experience** handling Meta API permissions, App Review compliance, and verification workflows.
-- **500+ Meta apps approved** across custom SaaS platforms, CRM tools, social schedulers, chatbot platforms, and marketing applications.
-- **10,000+ Advanced Access permissions cleared** across Facebook, Instagram, and WhatsApp APIs.
-- Specialized in diagnosing and resolving repeated rejections—including screencast issues, unclear use-case descriptions, permission mismatches, demo login blockers, and Business Portfolio document rejections.
-- **Security-first workflow:** No personal Facebook or Meta account password is required. Work is completed using Admin role access on your Meta App and a demo login for your application.
-- **Client Results & Reviews:** Explore my [Case Studies](https://singhamandeep.com/case-studies/) and [Client Reviews](https://singhamandeep.com/reviews/).
-- **SaaS Products & Portfolio:** Explore the SaaS platforms, products, and tools I operate through [Our Work](https://singhamandeep.com/our-work/).
+- **500+ Meta apps approved** across custom SaaS platforms, CRMs, social schedulers, chatbot platforms, and marketing tools.
+- **10,000+ Advanced Access permissions approved** across Facebook, Instagram, and WhatsApp APIs.
+- **Security-first workflow:** No personal Facebook or Meta account password is ever required. Work is completed using Admin role access on your Meta App and a demo login for your application.
+- **Learn More:** [About Amandeep Singh](https://singhamandeep.com/about/) &middot; [Case Studies](https://singhamandeep.com/case-studies/) &middot; [Client Reviews](https://singhamandeep.com/reviews/) &middot; [Our Work](https://singhamandeep.com/our-work/)
 
-## Core API Approval & Verification Services
+---
 
-- **[Facebook App Review Service](https://singhamandeep.com/facebook-app-review-service/)** — Use-case preparation, compliant screencasts, reviewer instructions, and submission for Facebook Graph API Advanced Access.
-- **[Instagram App Review Service](https://singhamandeep.com/instagram-app-review-service/)** — Permission approval for Instagram Graph API, content publishing, comments, insights, and messaging.
-- **[WhatsApp App Review Service](https://singhamandeep.com/whatsapp-app-review-service/)** — WhatsApp Cloud API permissions, Embedded Signup readiness, and compliance submission.
-- **[Meta Business Verification Service](https://singhamandeep.com/meta-business-verification-service/)** — Business Portfolio alignment, legal document review, and rejection resolution.
-- **Meta App Review Rejection Fix Service** — Rejection diagnosis, permission dependency analysis, screencast corrections, reviewer documentation, and compliant resubmission preparation.
-- **[Meta Tech Provider Onboarding & Compliance](https://singhamandeep.com/meta-tech-provider-verification/)** — Tech Provider onboarding, Business Portfolio Verification, App Review preparation, and compliance with current Meta platform requirements.
-- **[Google, YouTube & LinkedIn API Services](https://singhamandeep.com/services/)** — OAuth consent screen verification and API approval preparation.
+## API Approval & Verification Services
 
-## Meta API & Permission Scope
+Every platform has its own review criteria, OAuth requirements, and screencast standards. Each service below links to its dedicated guide or service page on [singhamandeep.com](https://singhamandeep.com/):
 
-### Facebook Graph API & Pages
-- `pages_show_list`, `pages_read_engagement`, `pages_read_user_content`
-- `pages_manage_posts`, `pages_manage_engagement`, `pages_manage_metadata`
-- `pages_messaging`, `publish_video`, `read_insights`
-- Facebook Login OAuth readiness, Data Deletion Callback compliance, and Live Mode submission checks
+| Platform / Service | What Is Covered | Details |
+| :--- | :--- | :--- |
+| **Facebook App Review** | Pages (`pages_manage_posts`, `pages_messaging`, `pages_read_engagement`, `pages_show_list`), Lead Ads (`leads_retrieval`), and Graph API Advanced Access | [Facebook App Review Service](https://singhamandeep.com/facebook-app-review-service/) |
+| **Facebook Ads & Marketing API** | Marketing API scopes (`ads_read`, `ads_management`, `business_management`) for ads dashboards and analytics SaaS | [Marketing API Case Study](https://singhamandeep.com/ads_read-permission-approved/) |
+| **Instagram Graph API** | Instagram Publishing (`instagram_content_publish`), DMs (`instagram_manage_messages`), Comments, Insights & Business Login | [Instagram App Review Service](https://singhamandeep.com/instagram-app-review-service/) |
+| **WhatsApp Cloud API** | `whatsapp_business_messaging`, `whatsapp_business_management`, Embedded Signup & App Review compliance | [WhatsApp App Review Service](https://singhamandeep.com/whatsapp-app-review-service/) |
+| **Threads API** | Threads OAuth setup, `threads_basic`, `threads_content_publish`, and `threads_manage_insights` App Review | [Meta & Threads Review Guide](https://singhamandeep.com/meta-app-review-process/) |
+| **Meta Business Verification** | Business Portfolio verification preparation, document alignment, domain verification & rejection resolution | [Business Verification Service](https://singhamandeep.com/meta-business-verification-service/) |
+| **Meta Tech Provider Verification** | Tech Provider onboarding compliance, Business Portfolio architecture & multi-client SaaS approval | [Tech Provider Verification](https://singhamandeep.com/meta-tech-provider-verification/) |
+| **Meta App Review Rejection Fix** | Diagnosing repeated rejections—screencast gaps, use-case mismatches, demo login blockers & resubmissions | [Rejection Fix Service](https://singhamandeep.com/meta-app-review-rejection-fix/) |
+| **Google Cloud & OAuth Verification** | Google Cloud OAuth consent screen verification, sensitive/restricted scopes & Workspace API approval | [Google API Verification Service](https://singhamandeep.com/google-api-verification-service/) |
+| **YouTube Data API Verification** | YouTube Data API v3 OAuth 2.0 app verification, upload/channel/analytics scopes & audit readiness | [YouTube API Verification Guide](https://singhamandeep.com/youtube-api-key-vs-oauth-2-verification/) |
+| **LinkedIn API Setup & Approval** | LinkedIn developer app setup, OAuth flows, Community Management API & publishing scopes | [LinkedIn API Setup Service](https://singhamandeep.com/linkedin-api-setup-service/) |
+| **LinkedIn Ads API (Standard Tier)** | LinkedIn Advertising API Standard Tier upgrade, reporting & campaign management access | [LinkedIn Ads API Guide](https://singhamandeep.com/linkedin-advertising-api-standard-tier-upgrade/) |
+| **TikTok Content Posting API** | Login Kit, Share Kit, Content Posting API (`video.upload`, `video.publish`) & audit demo preparation | [TikTok 5-Scope Case Study](https://singhamandeep.com/case-studies/) |
+| **X (Twitter) API Access** | X developer app setup, OAuth 1.0a / OAuth 2.0 configuration & posting workflow integration | [X API Access Hub](https://singhamandeep.com/x-api-access/) |
 
-### Instagram API with Facebook Login & Unified Login
-*(Both flows use `instagram_*` permissions; Unified Login operates through Facebook Login for Business configurations for Business Portfolio-owned apps.)*
-- `instagram_basic`
-- `instagram_content_publish`
-- `instagram_manage_comments`
-- `instagram_manage_messages`
-- `instagram_manage_insights`
+---
 
-### Instagram API with Instagram Login
-- `instagram_business_basic`
-- `instagram_business_content_publish`
-- `instagram_business_manage_comments`
-- `instagram_business_manage_messages`
-- `instagram_business_manage_insights`
+## SaaS Script Setup & Multi-Platform App Approvals
 
-### WhatsApp Business Platform & Cloud API
-- `whatsapp_business_management`
-- `whatsapp_business_messaging`
-- WhatsApp Embedded Signup & multi-tenant SaaS App Review preparation
+End-to-end API setup and App Review submission for popular self-hosted SaaS scripts and social media tools:
 
-### Meta Marketing API, Advertising & Event Data
-- `ads_read`, `ads_management`, `pages_manage_ads`
-- `leads_retrieval`, `business_management`, `catalog_management`
-- `instagram_manage_events` (Conversions & event dataset workflows)
-- Marketing API access tiers, Lead Ads compliance, and Business Portfolio asset access
+| Script | Approval Page | Script | Approval Page |
+| :--- | :--- | :--- | :--- |
+| **ChatPion** | [ChatPion App Approval](https://singhamandeep.com/chatpion-app-approval/) | **Beepost** | [Beepost App Approval](https://singhamandeep.com/beepost-app-approval/) |
+| **BotSailor** | [BotSailor App Approval](https://singhamandeep.com/botsailor-app-approval/) | **Midrub** | [Midrub App Approval](https://singhamandeep.com/midrub-app-approval/) |
+| **Stackposts** | [Stackposts App Approval](https://singhamandeep.com/stackposts-app-approval/) | **SocialAI** | [SocialAI App Approval](https://singhamandeep.com/socialai-app-approval/) |
+| **Chatwoot** | [Chatwoot App Approval](https://singhamandeep.com/chatwoot-app-approval/) | **IniBazar** | [IniBazar App Approval](https://singhamandeep.com/inibazar-app-approval/) |
+| **MagicAI** | [MagicAI App Approval](https://singhamandeep.com/magicai-app-approval/) | **SocialVibe** | [SocialVibe App Approval](https://singhamandeep.com/socialvibe-app-approval/) |
+| **Postiz** | [Postiz App Approval](https://singhamandeep.com/postiz-app-approval/) | **Custom SaaS** | [Discuss on WhatsApp](https://wa.me/917009556505) |
 
-## My Meta App Review Process
+---
 
-1. **Application & Use-Case Assessment** — Reviewing your live platform, requested permissions, and Meta policy alignment.
-2. **Permission & Dependency Check** — Confirming the exact permissions required for your product flow so unnecessary scopes do not trigger rejections.
-3. **Compliance & Readiness Review** — Checking privacy policy, data deletion instructions, Business Portfolio details, and test credentials.
-4. **Screencast Preparation** — Recording clear, reviewer-ready screencasts demonstrating each requested permission end to end.
-5. **Reviewer Instructions & Submission** — Writing step-by-step verification notes and submitting the review package in the Meta App Dashboard.
-6. **Rejection Analysis & Resubmission Preparation** — If Meta requests changes or rejects a permission, diagnosing the exact reason and preparing the resubmission.
-7. **Final Approval & Permission Verification** — Confirming the final App Review decision, approved permissions, and Advanced Access status in the Meta App Dashboard.
+## Key Meta Permissions Covered
 
-> **Service Scope Note:** My App Review and API approval services cover permission approvals, compliance preparation, screencasts, reviewer documentation, and verification workflows—not custom software or full-stack application development. If missing application features or code changes are required to meet Meta's policies, your development team handles the code implementation.
+- **Facebook Pages & Messaging:** `pages_show_list`, `pages_read_engagement`, `pages_read_user_content`, `pages_manage_posts`, `pages_messaging`, `leads_retrieval`
+- **Facebook Ads & Marketing API:** `ads_read`, `ads_management`, `business_management`
+- **Instagram Graph & Business API:** `instagram_basic`, `instagram_business_basic`, `instagram_manage_insights`, `instagram_business_manage_insights`, `instagram_content_publish`, `instagram_manage_messages`, `instagram_business_manage_messages`
+- **WhatsApp Cloud API:** `whatsapp_business_messaging`, `whatsapp_business_management`
+- **Threads API:** `threads_basic`, `threads_content_publish`, `threads_manage_insights`
 
-## SaaS Script App Approval Experience
+---
 
-I provide independent Meta App Review and API permission approval services for businesses running widely used white-label SaaS platforms *(independent service; not officially affiliated with these vendors)*:
+## How My Security-First Workflow Works
 
-- [ChatPion App Approval](https://singhamandeep.com/chatpion-app-approval/) — Facebook, Instagram, and messaging permissions for ChatPion SaaS setups.
-- [BotSailor App Approval](https://singhamandeep.com/botsailor-app-approval/) — WhatsApp Cloud API, Facebook, and Instagram chatbot permissions.
-- [Stackposts App Approval](https://singhamandeep.com/stackposts-app-approval/) — Social publishing and engagement permissions for Stackposts.
-- [Chatwoot App Approval](https://singhamandeep.com/chatwoot-app-approval/) — Omnichannel Facebook, Instagram, and WhatsApp inbox permissions.
-- [MagicAI App Approval](https://singhamandeep.com/magicai-app-approval/) — Social publishing and API approvals for MagicAI installations.
-- [Postiz App Approval](https://singhamandeep.com/postiz-app-approval/) — Multi-platform social scheduling API permissions.
-- [Beepost App Approval](https://singhamandeep.com/beepost-app-approval/) — Facebook and Instagram publishing permission approvals.
-- [Midrub App Approval](https://singhamandeep.com/midrub-app-approval/) — Social marketing and automation API review submissions.
-- [SocialAI App Approval](https://singhamandeep.com/socialai-app-approval/) — Meta Graph API approvals for SocialAI platforms.
-- [IniBazar App Approval](https://singhamandeep.com/inibazar-app-approval/) — E-commerce and social messaging API permissions.
-- [SocialVibe App Approval](https://singhamandeep.com/socialvibe-app-approval/) — Social media management API permission approvals.
+1. **Scope & Rejection Audit:** Share your app link, required permissions, and any prior rejection message on WhatsApp. I review what Meta reviewers are actually looking for and identify any missing setup or compliance gaps.
+2. **Role-Based Access Only:** You never share your personal Facebook or Meta password. I work strictly through Admin role access on your Meta App and a working demo login for your product.
+3. **Complete Preparation & Screencasts:** OAuth/redirect verification, test API calls (within Meta's 30-day window), allowed-usage mapping, reviewer instructions, and step-by-step screencast flows matching every requested permission.
+4. **Submission & Follow-Up:** Complete App Review submission, tracking, and handling any follow-up questions or resubmissions if Meta requests clarification.
 
-## Approval Policy & Timeline
+---
 
-- **Approval or Refund Policy:** Yes, we work on a 100% approval or 100% refund basis. If any permission is not approved, you get a refund for that permission.
-- **New Applications:** Preparation and submission typically within 3 days after receiving all required access, information, and application readiness.
-- **Previously Rejected Applications:** Same-day resubmission may be possible if all required information and application features are ready.
-- **Meta Review Time:** Typically 10–20 days, although actual review times may vary.
-- **Review Authority:** Final approval decisions and actual review durations are controlled exclusively by Meta.
+## Common Rejections I Diagnose & Resolve
 
-## Public Technical Guides & Resources
+- **Screencast mismatches:** Recording does not show the full OAuth login, permission grant, and live in-app user action for every requested scope.
+- **Demo login blockers:** Reviewers cannot log in, encounter 2FA walls, broken redirects, or empty dashboards with no usable test data.
+- **Over-requested permissions:** Requesting scopes your product does not actively demonstrate in the UI (or mixing unrelated Marketing API scopes with Page/Instagram reporting).
+- **Business Portfolio document rejections:** Mismatched legal names, addresses, domains, or supporting documents during Meta Business Verification.
+- **Unclear use-case descriptions:** Generic explanations that fail to connect each API scope to visible user value.
 
-- [Meta App Review Handbook (Public Technical Handbook)](https://github.com/amandeepsinghkhalsa/meta-app-review-handbook)
-- [Meta Access Verification Retired: Current Requirements](https://singhamandeep.com/meta-access-verification-retired/)
-- [Meta App Review Rejection Reasons & Fixes](https://singhamandeep.com/meta-app-review-rejection-reasons/)
-- [Service Pricing](https://singhamandeep.com/pricing/)
+---
 
-## Connect With Me
+## Timeline, Refund Policy & Proof of Work
 
-- **Website:** [singhamandeep.com](https://singhamandeep.com/)
-- **LinkedIn:** [linkedin.com/in/meta-api-expert](https://www.linkedin.com/in/meta-api-expert/)
-- **Medium:** [metaapiexpert.medium.com](https://metaapiexpert.medium.com/)
-- **YouTube:** [YouTube Channel](https://www.youtube.com/channel/UC0LvaAAomyOiIrZU3pjEdug)
-- **X (Twitter):** [@amandeep_the](https://x.com/amandeep_the)
-- **Facebook:** [Amandeepsingh.the](https://www.facebook.com/Amandeepsingh.the)
-- **Instagram:** [@amandeepsingh.the](https://www.instagram.com/amandeepsingh.the)
-- **WhatsApp:** [Message Directly](https://wa.me/917009556505)
+- **Timeline:** New app: about 3 days for our complete preparation and submission. If the app was already applied or rejected before, submission can happen the same day. Then Meta's review takes 10–20 days (less or more).
+- **Refund Policy (Meta App Review):** Yes, we work on a 100% approval or 100% refund basis. If any permission is not approved, you get a refund for that permission.
+- **Public Technical Handbook:** [meta-app-review-handbook](https://github.com/amandeepsinghkhalsa/meta-app-review-handbook) — open-source checklists, screencast guidelines, and rejection diagnostics.
+- **Selected Real Approvals (Client names & App IDs removed — see [Case Studies](https://singhamandeep.com/case-studies/)):**
+  - `instagram_business_basic` + `instagram_business_manage_insights` approved after **6 prior not-approved submissions** (23 September 2026)
+  - `instagram_business_basic` + `instagram_business_manage_insights` approved on the **3rd submission** (14 October 2026)
+  - `ads_read` approved **the very next day** after it was the only red row (14 September 2026)
+  - `pages_manage_posts`, `pages_show_list`, `pages_read_engagement` approved together (14 September 2026)
+  - `17 Meta Permissions` approved in a single ChatPion Messenger chatbot submission
+  - `TikTok Content Posting API` 5-scope approval case study
+- **Live Approval Proof on YouTube ([@MetaApiExpert](https://www.youtube.com/@MetaApiExpert)):**
+  - [Marketing API & Facebook Pages Permissions Approved](https://youtu.be/xyiNh-f4Izw)
+  - [Instagram & Pages Approved on 1st Try After 2 Prior Rejections](https://www.youtube.com/watch?v=LTA9aQn6DcY)
+  - [10 Facebook Pages & Marketing API Permissions Approved on 1st Try](https://www.youtube.com/watch?v=VOqEF5eNvJg)
 
-## Disclaimer
+---
 
-I am an independent Meta API verification and compliance specialist and am not affiliated with, employed by, or officially endorsed by Meta Platforms, Inc. All final application, Business Portfolio, and permission approval decisions are made exclusively by the respective platform providers.
+## Frequently Asked Questions
+
+**Do you need my personal Facebook or Meta password?**  
+No. Work is done strictly through Admin role access on your Meta App and a demo login for your application.
+
+**Can you help if my app was already rejected multiple times?**  
+Yes. Repeated rejections (2, 4, or even 6+ prior attempts) are a core part of my work. I diagnose the exact rejection reason, rebuild the reviewer flow and screencast evidence, and resubmit.
+
+**Which platforms do you handle besides Meta?**  
+Alongside Facebook, Instagram, WhatsApp Cloud API, Threads, and Meta Business/Tech Provider Verification, I also handle Google Cloud / OAuth verification, YouTube Data API verification, LinkedIn & LinkedIn Ads API, TikTok Content Posting API, and X (Twitter) API setup.
+
+**What is your refund policy?**  
+Yes, we work on a 100% approval or 100% refund basis. If any permission is not approved, you get a refund for that permission.
+
+---
+
+## Direct Consultation
+
+<div align="center">
+
+**Have a new app to submit or a rejected App Review to fix?**  
+Send your app link, required permissions, and any rejection screenshot directly on WhatsApp for the fastest response.
+
+<br />
+
+<a href="https://wa.me/917009556505">
+  <img src="https://img.shields.io/badge/WHATSAPP-%2B91%2070095%2056505-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" width="460" alt="Message Amandeep Singh on WhatsApp" />
+</a>
+
+<br />
+
+<p>
+  <a href="https://wa.me/917009556505"><strong>https://wa.me/917009556505</strong></a> &nbsp;&bull;&nbsp; <a href="https://singhamandeep.com/contact/">Contact Page</a>
+</p>
+
+</div>
+
+---
+
+## Official Profiles & Verified Links
+
+<div align="center">
+
+<p>
+  <a href="https://singhamandeep.com/"><img src="https://img.shields.io/badge/singhamandeep.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linktr.ee/meta_api_expert"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree" /></a>
+  <a href="https://www.youtube.com/@MetaApiExpert"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://github.com/amandeepsinghkhalsa/meta-app-review-handbook"><img src="https://img.shields.io/badge/API%20Handbook-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Handbook" /></a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/meta-api-expert/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/meta_api_expert"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.facebook.com/amandeep.api.expert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/amandeep_api_expert/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://bsky.app/profile/meta-api-expert.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
+  <a href="https://www.quora.com/profile/Amandeep-Singh-948"><img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" /></a>
+</p>
+
+<p>
+  <a href="https://substack.com/@metaapiexpert"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
+  <a href="https://medium.com/@metaapiexpert"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://hashnode.com/@metaapiexpert"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
+  <a href="https://dev.to/meta_api_expert"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://www.indiehackers.com/metaapiexpert"><img src="https://img.shields.io/badge/Indie%20Hackers-0E2439?style=for-the-badge&logo=indiehackers&logoColor=white" alt="Indie Hackers" /></a>
+  <a href="https://www.producthunt.com/@meta_api_expert"><img src="https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" /></a>
+</p>
+
+<p>
+  <a href="https://www.trustpilot.com/review/singhamandeep.com"><img src="https://img.shields.io/badge/Trustpilot-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Trustpilot" /></a>
+  <a href="https://clutch.co/profile/singhamandeepcom"><img src="https://img.shields.io/badge/Clutch-17313B?style=for-the-badge" alt="Clutch" /></a>
+  <a href="https://www.goodfirms.co/company/singhamandeep-com"><img src="https://img.shields.io/badge/GoodFirms-0052CC?style=for-the-badge" alt="GoodFirms" /></a>
+  <a href="https://www.crunchbase.com/organization/singhamandeep-com"><img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white" alt="Crunchbase" /></a>
+  <a href="https://contra.com/meta_api_expert"><img src="https://img.shields.io/badge/Contra-6B4FBB?style=for-the-badge" alt="Contra" /></a>
+</p>
+
+</div>
