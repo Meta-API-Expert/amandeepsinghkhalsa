@@ -25,7 +25,7 @@
   <a href="https://singhamandeep.com/">Website</a> &nbsp;&bull;&nbsp;
   <a href="https://singhamandeep.com/case-studies/">Case Studies</a> &nbsp;&bull;&nbsp;
   <a href="https://singhamandeep.com/reviews/">Client Reviews</a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/amandeepsinghkhalsa/meta-app-review-handbook">Technical Handbook</a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/meta-api-expert/meta-app-review-handbook">Technical Handbook</a> &nbsp;&bull;&nbsp;
   <a href="https://singhamandeep.com/contact/">Contact Page</a>
 </p>
 
@@ -116,7 +116,7 @@ End-to-end API setup and App Review submission for popular self-hosted SaaS scri
 
 - **Timeline:** New app: about 3 days for our complete preparation and submission. If the app was already applied or rejected before, submission can happen the same day. Then Meta's review takes 10–20 days (less or more).
 - **Refund Policy (Meta App Review):** Yes, we work on a 100% approval or 100% refund basis. If any permission is not approved, you get a refund for that permission.
-- **Public Technical Handbook:** [meta-app-review-handbook](https://github.com/amandeepsinghkhalsa/meta-app-review-handbook) — open-source checklists, screencast guidelines, and rejection diagnostics.
+- **Public Technical Handbook:** [meta-app-review-handbook](https://github.com/meta-api-expert/meta-app-review-handbook) — open-source checklists, screencast guidelines, and rejection diagnostics.
 - **Selected Real Approvals (Client names & App IDs removed — see [Case Studies](https://singhamandeep.com/case-studies/)):**
   - `instagram_business_basic` + `instagram_business_manage_insights` approved after **6 prior not-approved submissions** (23 September 2026)
   - `instagram_business_basic` + `instagram_business_manage_insights` approved on the **3rd submission** (14 October 2026)
@@ -178,7 +178,7 @@ Send your app link, required permissions, and any rejection screenshot directly 
   <a href="https://singhamandeep.com/"><img src="https://img.shields.io/badge/singhamandeep.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://linktr.ee/meta_api_expert"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree" /></a>
   <a href="https://www.youtube.com/@MetaApiExpert"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://github.com/amandeepsinghkhalsa/meta-app-review-handbook"><img src="https://img.shields.io/badge/API%20Handbook-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Handbook" /></a>
+  <a href="https://github.com/meta-api-expert/meta-app-review-handbook"><img src="https://img.shields.io/badge/API%20Handbook-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Handbook" /></a>
 </p>
 
 <p>
